@@ -1,0 +1,2 @@
+# install vulcan library
+sudo pacman -S vulkan-radeon mesa mesa-vdpau lib32-vulkan-radeon lib32-mesa
